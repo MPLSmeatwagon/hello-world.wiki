@@ -1,0 +1,1 @@
+my footer should have a [link](cnn.com) and a pic![image](https://www.minneapolisparks.org/_asset/tgwn9k/internal_banner/webber_pool_banner.jpg)
